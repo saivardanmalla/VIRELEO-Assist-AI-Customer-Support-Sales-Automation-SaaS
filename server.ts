@@ -442,6 +442,15 @@ ${contextBlock || 'No knowledge sources available.'}`;
   });
 });
 
+// --- Serve built frontend (dist/) in production ---
+const distDir = path.resolve(process.cwd(), 'dist');
+if (fs.existsSync(distDir)) {
+  app.use(express.static(distDir));
+  app.get('*', (_req, res) => {
+    res.sendFile(path.join(distDir, 'index.html'));
+  });
+}
+
 app.listen(PORT, () => {
   console.log(`VIRELEO Assist API server running on http://localhost:${PORT}`);
 });
