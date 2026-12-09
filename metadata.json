@@ -1,0 +1,6 @@
+{
+  "name": "VIRELEO Assist",
+  "description": "Intelligent Support. Smarter Sales. Enterprise AI-powered customer support and sales automation workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
